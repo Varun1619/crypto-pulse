@@ -1,0 +1,11 @@
+kafka-python>=2.0.2
+websocket-client>=1.6.0
+duckdb>=0.9.0
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+pandas>=2.0.0
+plotly>=5.18.0
+
+# Stream processing alternatives (choose one for production scale-out):
+# faust-streaming>=0.10.0   # lightweight Kafka Streams-style processing
+# pyspark>=3.5.0            # full Spark Structured Streaming
